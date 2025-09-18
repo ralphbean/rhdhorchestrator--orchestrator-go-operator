@@ -36,7 +36,8 @@ USER 65532:65532
 
 LABEL com.redhat.component="RHDH Orchestrator Operator"
 LABEL distribution-scope="public"
-LABEL name="rhdh-orchestrator-operator-bundle"
+LABEL name="rhdh-orchestrator-dev-preview-beta/controller-rhel9-operator"
+LABEL cpe="cpe:/a:redhat:rhdh:1.6::el9"
 LABEL release="1.6.1"
 LABEL version="1.6.1"
 LABEL maintainer="Red Hat jubah@redhat.com"
